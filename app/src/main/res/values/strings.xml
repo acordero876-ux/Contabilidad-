@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">SaldoClaro</string>
+
+    <!-- Navigation -->
+    <string name="nav_summary">Resumen</string>
+    <string name="nav_ledger">Movimientos</string>
+    <string name="nav_reports">Informes</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- Common accounting labels -->
+    <string name="label_previous_balance">Balance anterior</string>
+    <string name="label_current_balance">Balance actual</string>
+    <string name="label_income">Ingresos</string>
+    <string name="label_expenses">Egresos</string>
+    <string name="label_net_result">Resultado neto</string>
+    <string name="label_initial_balance">Saldo inicial base</string>
+    <string name="label_ledger_default">Libro Principal</string>
+
+    <!-- Period labels -->
+    <string name="period_day">Día</string>
+    <string name="period_week">Semana</string>
+    <string name="period_month">Mes</string>
+    <string name="period_quarter">Trimestre</string>
+    <string name="period_year">Año</string>
+    <string name="period_custom">Rango</string>
+
+    <!-- Actions -->
+    <string name="action_new_entry">Registrar movimiento</string>
+    <string name="action_new_income">Nuevo ingreso</string>
+    <string name="action_new_expense">Nuevo egreso</string>
+    <string name="action_view_report">Ver informe</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_edit">Editar</string>
+    <string name="action_export_pdf">PDF</string>
+    <string name="action_export_csv">CSV</string>
+    <string name="action_share_text">Compartir</string>
+    <string name="action_save_report">Guardar cierre</string>
+    <string name="action_set_initial_balance">Configurar saldo inicial</string>
+    <string name="action_see_all">Ver todos</string>
+    <string name="action_add_department">Agregar depto.</string>
+    <string name="action_manage_categories">Modificar categorías</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_empty_ledger">Ilustración de libro contable vacío</string>
+    <string name="cd_header_banner">Banner decorativo del libro contable</string>
+    <string name="cd_prev_period">Período anterior</string>
+    <string name="cd_next_period">Período siguiente</string>
+    <string name="cd_configure_book">Configurar libro contable</string>
+    <string name="cd_add_movement">Agregar movimiento</string>
+    <string name="cd_clear_search">Limpiar búsqueda</string>
+</resources>

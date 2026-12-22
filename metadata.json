@@ -1,0 +1,6 @@
+{
+  "name": "SaldoClaro",
+  "description": "Aplicación de contabilidad para registrar ingresos y egresos, consultar el balance anterior y actual, y generar informes financieros por período.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
